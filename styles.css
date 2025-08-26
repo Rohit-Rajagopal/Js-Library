@@ -1,0 +1,136 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Main container */
+.display {
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 2rem;
+}
+
+/* Book list styles */
+.book-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.book-list li {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.book-list p {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+/* Buttons inside book list */
+.book-list button {
+    margin-right: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.delete {
+    background-color: #ff6b6b;
+    color: white;
+}
+
+.update {
+    background-color: #4caf50;
+    color: white;
+}
+
+/* Show dialog button */
+.show-dialog {
+    padding: 0.7rem 1.2rem;
+    font-size: 1rem;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.show-dialog:hover {
+    background-color: #0056b3;
+}
+
+/* Dialog styles */
+dialog.form-input {
+    border: none;
+    border-radius: 10px;
+    padding: 2rem;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+/* Form elements */
+form label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.3rem;
+    font-weight: 500;
+}
+
+form input[type="text"],
+form input[type="number"] {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+form input[type="checkbox"] {
+    transform: scale(1.2);
+    margin-left: 0.5rem;
+}
+
+/* Form buttons */
+#form-submit,
+#form-cancel {
+    margin-top: 1.5rem;
+    padding: 0.6rem 1rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#form-submit {
+    background-color: #28a745;
+    color: white;
+    margin-right: 0.5rem;
+}
+
+#form-cancel {
+    background-color: #dc3545;
+    color: white;
+}
